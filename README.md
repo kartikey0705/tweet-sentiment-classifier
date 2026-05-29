@@ -1,4 +1,5 @@
 # Twitter Airline Sentiment Classifier
+🚀 **Live Demo:** https://huggingface.co/spaces/kartikeybhardwaj/twitter-airline-sentiment
 
 A 3-class sentiment classifier (Negative / Neutral / Positive) trained on the
 [Twitter US Airline Sentiment dataset](https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment).
